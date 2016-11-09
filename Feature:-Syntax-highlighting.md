@@ -9,6 +9,7 @@ To use a custom Aurelia theme, perform the following steps:
 - Pick Color Theme
 
 And pick one of the Aurelia prefixed themes you like. 
+![Aurelia customized themes](https://raw.githubusercontent.com/aurelia/vscode-extension/master/images/aurelia-themes.png)
 
 To create a custom theme (or modify an existing custom theme) follow the instructions provided at the [Creating a customized theme with Aurelia syntax](https://github.com/aurelia/vscode-extension/wiki/Creating-a-customized-theme-with-Aurelia-syntax-support) article.
 

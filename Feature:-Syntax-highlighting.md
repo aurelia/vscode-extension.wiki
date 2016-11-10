@@ -15,8 +15,8 @@ To create a custom theme (or modify an existing custom theme) follow the instruc
 
 #Themes
 Below are screenshots of the different themes available:
-##Aurelia Dark+
+##Aurelia Dark/ Aurelia Dark+
 ![Aurelia Dark+ Theme](https://raw.githubusercontent.com/aurelia/vscode-extension/master/images/dark-aurelia-syntax.PNG)
 
-##Aurelia Light+
+##Aurelia Light/ Aurelia Light+
 ![Aurelia Light+ Themes](https://raw.githubusercontent.com/aurelia/vscode-extension/master/images/light-aurelia-syntax.PNG)

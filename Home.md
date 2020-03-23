@@ -10,5 +10,6 @@
 - [Aurelia open related file](https://github.com/aurelia/vscode-extension/wiki/Command-Open-Related-File)
 - Aurelia-CLI commands for command pallet
 - [Autocomplete](https://github.com/aurelia/vscode-extension/wiki/Autocomplete)
+  - [View Autocomplete](https://github.com/aurelia/vscode-extension/wiki/View-Autocomplete)
 - HTML diagnostics/ codefix
- - Warn on the possible incorrect naming of an attribute
+  - Warn on the possible incorrect naming of an attribute

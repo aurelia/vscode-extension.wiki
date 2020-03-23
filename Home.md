@@ -13,3 +13,7 @@
   - [View Autocomplete](https://github.com/aurelia/vscode-extension/wiki/View-Autocomplete)
 - HTML diagnostics/ codefix
   - Warn on the possible incorrect naming of an attribute
+
+## Development
+
+- [Developing the extension](https://github.com/aurelia/vscode-extension/wiki/Developing-the-extension)

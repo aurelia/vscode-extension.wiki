@@ -49,6 +49,8 @@ The extension, will parse all of these paths
 Eg. following folder structure should work
 
 Project
+
+```
 - /src
 - /some
 ---- /other
@@ -56,6 +58,7 @@ Project
 ------------ /one
 ------------ /two
 ------------ /three
+```
 
 Note: just specifying "some" would have been enough. (similar to why "src" enough)
 
